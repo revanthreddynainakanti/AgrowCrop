@@ -1,0 +1,6 @@
+type: specs.openrewrite.org/v1beta/recipe
+name: com.agrowcrop.UpgradeToJava21
+displayName: Upgrade AgrowCrop to Java 21
+description: Upgrade AgrowCrop service to Java 21
+recipeList:
+  - org.openrewrite.java.migrate.UpgradeToJava21
